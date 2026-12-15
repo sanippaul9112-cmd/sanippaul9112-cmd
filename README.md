@@ -1,22 +1,31 @@
-# Hi, I'm Sandip Paul 👋
+# Hi, I'm Sandip 👋
 
-AI enthusiast, developer, and game creator from Jalpaiguri, India.
+### Software Designer & Developer
 
-## What I'm building
-- 🎙️ **Bengali voice assistant** — local Ollama brain + Murf Falcon TTS (Python, FastAPI)
-- 🎮 **Browser voxel game** — a single-file HTML5 sandbox
-- 🧠 **Local LLM experiments** — llama.cpp with small GGUF models
+I'm a software designer and developer interested in creating modern digital experiences, intelligent applications, and innovative software solutions.
 
-## Tech I use
-Python · JavaScript · HTML5 · FastAPI · Ollama · llama.cpp · Git
+### What I Do
+- 🌐 Website Design & Development
+- 🖥️ Desktop Application Development
+- 🤖 AI Systems & Intelligent Applications
+- 🐍 Python Programming
+- 🎨 UI/UX Design
+- ⚙️ Software Development & Automation
 
-## Currently
-- Shipping small, useful projects in public
-- Open to collaboration on AI, automation, and game projects
+### Technologies & Interests
+- Python
+- HTML, CSS & JavaScript
+- AI & Machine Learning
+- Desktop Software
+- Web Technologies
+- Application Architecture
 
-<!-- DAILY:START -->
-_Last profile update: 2026-10-27._
-<!-- DAILY:END -->
+### My Approach
+I enjoy exploring new technologies, designing practical solutions, and turning creative ideas into functional software.
 
-## Find me
-- GitHub: https://github.com/sanippaul9112-cmd
+### Current Focus
+Building AI-powered applications, desktop assistants, and modern software experiences.
+
+---
+
+**Designing ideas. Building technology. Creating solutions.**
